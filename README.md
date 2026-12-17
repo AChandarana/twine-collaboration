@@ -4,8 +4,6 @@ An unofficial collaboration extension for [Twine](https://twinery.org/), based o
 
 The original Twine project is [klembot/twinejs](https://github.com/klembot/twinejs), created by Chris Klimas and maintained by its contributors. This project is independently maintained and is not an official Twine release. It is not affiliated with Lucidchart.
 
-No example story, personal server, account, invitation, or deployment credential is included. A new installation starts with an empty library.
-
 ## Status and platform support
 
 | Edition | Status | How it stores stories |

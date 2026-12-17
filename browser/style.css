@@ -1,0 +1,14 @@
+#tcpanel .guest h3{font-size:19px;margin:3px 0 8px}
+#tcpanel .guest label{font-size:14px;font-weight:600;margin-top:10px}
+#tcpanel .guest p{font-size:14px;line-height:1.5}
+#tcpanel .guest input{height:40px}
+#tcpanel .guest button{width:100%;padding:10px 14px;margin-top:6px;font-weight:600}
+#tcpanel .guest #joinHint{margin-bottom:0;font-size:13px}
+#tcpanel:has(.guest){width:min(420px,95vw);right:50%;top:14vh;transform:translateX(50%);box-shadow:0 15px 72px #1436592c;max-height:80vh}
+#tcpanel:has(.guest) header strong{color:var(--dark-blue);font-size:0}
+#tcpanel:has(.guest) header strong:after{content:"Twine Collaboration";font-size:15px}
+#tcpanel:has(.guest) header{padding:13px 20px;border-bottom:1px solid var(--light-gray)}
+#tcpanel:has(.guest) nav{display:none}
+#tcpanel:has(.guest) section{padding:18px 24px 24px}
+@media (max-height:630px){#tcpanel:has(.guest){top:7vh;max-height:88vh}}
+

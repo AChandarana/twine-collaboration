@@ -1,0 +1,45 @@
+#tcbar,#tcpanel,#tctoast{font:14px/1.4 var(--font-system);color:var(--black)}
+#tcbar{display:flex;align-items:center;gap:5px;margin:0 8px 0 4px;white-space:nowrap}
+#tcbar button,#tcpanel button,#tctoast button{font:inherit;background:none;color:var(--dark-blue);border:0;cursor:pointer;padding:5px 9px;border-radius:var(--corner-round)}
+#tcbar button{padding:3px 8px;font-size:13px}
+#tcbar button:hover,#tcpanel button:hover,#tctoast button:hover,#tcpanel .chosen{background:var(--faint-blue);box-shadow:inset 0 0 0 1px var(--light-blue)}
+#tcbar .primary,#tcpanel .primary{background:#245995;color:white;font-weight:550}
+#tcbar .primary:hover,#tcpanel .primary:hover{background:#18497f}
+#tcbar .face{color:white;width:24px;height:24px;line-height:18px;border-radius:50%;font-size:12px;font-weight:600;padding:0}
+#tcbar .status{color:var(--dark-gray)}
+#tcbar i{display:inline-block;margin-right:5px;border-radius:50%;width:7px;height:7px;background:#db9030}
+#tcbar i.live{background:#1d9b67}
+#tcpanel,#tctoast{background:var(--white);position:fixed;z-index:200000;border:1px solid var(--light-gray);border-radius:7px;box-shadow:0 7px 32px #0002}
+#tcpanel{top:calc(var(--control-height) + 6px);right:12px;width:min(380px,95vw);max-height:calc(100vh - var(--control-height) - 20px);overflow:auto;user-select:text}
+#tcpanel.wide{width:min(900px,96vw)}
+#tcpanel header,#tcpanel .line{display:flex;align-items:center;gap:6px;justify-content:space-between}
+#tcpanel header{font-size:17px;padding:7px 14px 2px 18px}
+#tcpanel #tcclose{font-size:22px;line-height:22px;color:var(--dark-gray)}
+#tcpanel nav{display:flex;gap:1px;flex-wrap:wrap;padding:6px 11px;border-bottom:1px solid var(--light-gray)}
+#tcpanel nav button{font-size:13px;padding:5px 6px}
+#tcpanel section{padding:15px 18px 20px;overflow-wrap:anywhere}
+#tcpanel label{display:block;font-weight:500}
+#tcpanel p,#tcpanel small{color:var(--dark-gray);font-size:13px}
+#tcpanel hr{height:1px;background:var(--light-gray);border:none;margin:17px 0}
+#tcpanel h3{margin:8px 0;font-size:15px}
+#tcpanel input:not([type=checkbox]),#tcpanel textarea,#tcpanel select{font:14px var(--font-system);color:inherit;background:var(--off-white);border:1px solid var(--gray);width:100%;padding:8px;margin:6px 0 12px;border-radius:4px;user-select:text}
+#tcpanel :focus-visible,#tcbar button:focus-visible{outline:2px solid var(--blue)}
+#tcpanel .line select{max-width:58%}
+#tcpanel .line{padding:4px 0}
+#tcpanel article{border-top:1px solid var(--light-gray);padding:10px 0}
+#tcpanel article.done{opacity:.65}
+#tcpanel .thread{overflow:auto;max-height:38vh;margin-bottom:8px}
+#tcpanel .message,#tcpanel pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#tcpanel blockquote,#tcpanel .reply{padding-left:10px;margin:6px;border-left:2px solid var(--blue)}
+#tcpanel .compare{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#tcpanel pre{background:var(--faint-blue);padding:8px;min-width:0}
+#tcpanel #source{font:13px/19px Consolas,monospace;height:56vh;white-space:pre;resize:vertical}
+#tctoast{bottom:24px;left:50%;transform:translateX(-50%);padding:10px 15px;max-width:600px;z-index:210000}
+#tcoverlay{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:5}
+#tcoverlay>div{position:absolute}
+.tcPointer{z-index:2}
+.tcPointer:before{display:block;content:"";height:18px;width:14px;background:currentColor;clip-path:polygon(0 0,100% 68%,54% 70%,26% 100%)}
+.tcPointer span{display:block;margin:-4px 0 0 12px;padding:3px 7px;color:white;border-radius:4px;font:12px var(--font-system);max-width:240px;overflow-wrap:anywhere}
+.tcSelect{border:2px solid currentColor;outline:1px solid #fff8;border-radius:6px}
+.tcCaret{display:inline-block;height:1.1em;vertical-align:text-bottom;border-left:2px solid;margin-left:-1px;margin-right:-1px}
+@media(max-width:920px){#tcbar .face,#tcbar .status{display:none}#tcbar button{padding:2px 4px}}
